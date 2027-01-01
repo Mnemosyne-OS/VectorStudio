@@ -1,0 +1,48 @@
+{
+  "name": "@mnemosyne-plugins/mnemo-svg",
+  "displayName": "Vector Studio",
+  "version": "0.1.0",
+  "category": "Creative",
+  "categories": [
+    "Design",
+    "Creative"
+  ],
+  "icon": "icon.svg",
+  "vendor": "Mnemosyne Labs",
+  "license": "MIT",
+  "description": "Drop any image (diagram, logo, floor plan, photo) and redraw it into clean, editable SVG code locally with baidu/Unlimited-SVG (MIT). Requires an NVIDIA GPU with 12 GB VRAM (or opt-in CPU mode in Settings > Images > Tools).",
+  "descriptionI18n": {
+    "en": "Drop any image (diagram, logo, floor plan, photo) and redraw it into clean, editable SVG code locally with baidu/Unlimited-SVG (MIT). Requires an NVIDIA GPU with 12 GB VRAM (or opt-in CPU mode in Settings > Images > Tools).",
+    "fr": "Déposez une image (schéma, logo, plan, photo) pour la redessiner en code SVG éditable en local avec baidu/Unlimited-SVG (MIT). Requiert un GPU NVIDIA 12 Go VRAM (ou le mode CPU expérimental dans Réglages › Images › Outils).",
+    "es": "Arrastra cualquier imagen (diagrama, logo, plano, foto) para redibujarla en código SVG editable en local con baidu/Unlimited-SVG (MIT). Requiere GPU NVIDIA de 12 GB VRAM (o modo CPU experimental en Ajustes › Imágenes › Herramientas)."
+  },
+  "keywords": [
+    "svg",
+    "vector",
+    "vectorize",
+    "unlimited-svg",
+    "image-to-svg",
+    "cad",
+    "design",
+    "local model"
+  ],
+  "permissions": [
+    "model:infer",
+    "dialog:open"
+  ],
+  "network": [],
+  "updateStrategy": "git",
+  "entrypoints": {
+    "renderer": "index.html"
+  },
+  "widgets": [
+    {
+      "id": "mnemo-svg-main",
+      "icon": "✒️",
+      "name": "Vector Studio",
+      "route": "index.html",
+      "defaultWidth": 1120,
+      "defaultHeight": 760
+    }
+  ]
+}
